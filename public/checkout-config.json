@@ -1,0 +1,10 @@
+{
+  "provider": "prodamus",
+  "checkoutUrl": "https://marafonstroynosti.payform.ru/?invoice_id=d55602d3789dc3f7464321367599c3b1&paylink=1",
+  "offerUrl": "",
+  "privacyUrl": "",
+  "supportUrl": "",
+  "amount": 199,
+  "currency": "RUB",
+  "mode": "preorder-first-month"
+}
